@@ -8,7 +8,7 @@ As I love teaching, I also give Reinforcement Learning classes at [Ecole polytec
 
 My PhD thesis (available [here](https://theses.hal.science/tel-04956954/)) focused on trying to Robustify **Reinforcement Learning**. Moreover, I have a great interest currently in :
 
-- **Reinforcement Learning with Human Feedback**
 - **Reinforcement Learning with Verifiable Reward**
-- **Bandit theory**
-- **Sampling in general**
+- **Online Distillation**
+- **Diffusion Modelling**
+- **New LLM architectures**
