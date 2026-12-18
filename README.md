@@ -1,3 +1,15 @@
+# Pierre Clavier’s personal website
+
+[pierreclavier.github.io](https://pierreclavier.github.io/) is built by GitHub Pages from the root of `master` using Jekyll.
+
+- **Home:** edit the introduction in `_includes/introduction.md` and the portrait in `index.html`.
+- **Research, Teaching and Service, Bio:** edit `research.html`, `teaching.html`, and `bio.html`. Earlier material is in `archive/`.
+- **Shared design:** `_layouts/academic.html` contains the navigation and footer, `assets/css/academic.css` sets the white theme, and `_config.yml` holds the menu and contact details.
+
+To build locally, run `bundle install` followed by `bundle exec jekyll build`. Run `bundle exec jekyll serve` to browse the result locally.
+
+## Original theme documentation
+
 [![](https://i.imgur.com/zNBkzj1.png)](https://beautifuljekyll.com/plans/)
 
 # Beautiful Jekyll

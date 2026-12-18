@@ -1,31 +1,8 @@
 ---
-layout: page
-title: Pierre Clavier
-subtitle: Research Scientist in Reinforcement Learning 
-show-avatar: False
+layout: academic
+title: Earlier news
 ---
 
-
-<img src="https://github.com/user-attachments/assets/ac79496d-b3cc-47a8-a1b6-2b5cb31f2f3f"
-     width="300"
-     style="float: left; margin: 30px;"
-     alt="ewrl_pierre_clavier1">
-{: style="text-align: justify"}
-Hello ! I am a Research Scientist, working at [Cohere](https://cohere.com/) on Reinforcement Learning applied to Large Language Models. Before this, I was a PhD candidate in Machine Learning, working at [CMAP](https://portail.polytechnique.edu/cmap/fr/page-daccueil) in [Ecole polytechnique](https://www.polytechnique.edu/) supervised by [Stéphanie Allassonnière](https://sites.google.com/site/stephanieallassonniere/), [Erwan Le Pennec](http://www.cmap.polytechnique.fr/~lepennec/fr/) and working closely with [Matthieu Geist](https://scholar.google.com/citations?user=ectPLEUAAAAJ&hl=fr). I was also part of [HeKA](https://team.inria.fr/heka/) at [Inria](https://www.inria.fr/fr) Paris.  I graduated from a Master in Mathematics and Machine Learning at [MVA](https://www.master-mva.com/) in [ENS Paris-Saclay](https://ens-paris-saclay.fr/). From January to March 2024, I was a visiting researcher at [Caltech](https://www.caltech.edu/) in  the Computing + Mathematical Sciences Department, supervised by [Adam Wierman](https://adamwierman.com/) and [Eric Mazumdar](http://users.cms.caltech.edu/~mazumdar/).
-
-As I love teaching, I also give Reinforcement Learning classes at [Ecole polytechnique](https://www.polytechnique.edu/) with a focus on applications of RL in LLMs. On the same topic, I will also give similar classes at [Ecole des Mines de Paris](https://www.minesparis.psl.eu/) in the Large-Scale Machine Learning course in 2026 as a Lecturer.
-{: style="text-align: justify"}
-
-
-My PhD thesis (available [here](https://theses.hal.science/tel-04956954/)) focused on trying to Robustify  **Reinforcement Learning**. Moreover, I have a great interest currently in :
-- **Reinforcement Learning with Human Feedback**
-- **Reinforcement Learning with Verifiable Reward** 
-- **Bandit theory**
-- **Sampling in general**  
-
-{: style="text-align: justify"}
-
-News : 
 
 **11/25** It was a pleasure to give a class about Post Training LLMs with Reinforcement Learning at Ecole Polytechnique. Thanks [Luiz Chamon](https://luizchamon.com/) for the invitation.
 
@@ -60,7 +37,6 @@ News :
 **01/2024** : I will be a visiting researcher in the [California Institut of Technology](https://www.caltech.edu/) in the group of Professor [Adam Wierman](https://adamwierman.com/) and [Eric Mazumdar](http://users.cms.caltech.edu/~mazumdar/) working on Robust RL ! 
 
 **11/2023** : I am organizing with [Neurips in Paris 2023](https://neuripsinparis.github.io/neurips2023paris/) with [Linus Bleistein](https://linusbleistein.github.io/) among other colleagues on the 6th and 7th of December 2023 at Sorbonne Université (Paris 5). A great occasion to meet and discuss recent advances in ML in central Paris !
-
 
 
 

@@ -6,7 +6,8 @@
 title: Pierre Clavier
 
 # Short description of your site
-description: PhD in Reinforcement Learning
+description: Pierre Clavier, Research Scientist at Cohere working on reinforcement learning for large language models.
+url: "https://pierreclavier.github.io"
 
 # Your name to show in the footer
 author: Pierre Clavier
@@ -14,9 +15,10 @@ author: Pierre Clavier
 # --- List of links in the navigation bar --- #
 
 navbar-links:
-  About Me: "aboutme"
-  Research: "research"
-  Teaching: "teaching"
+  Home: "/"
+  Research: "/research/"
+  Teaching and Service: "/teaching/"
+  Bio: "/bio/"
   
   
 # --- Logo --- #
@@ -172,7 +174,6 @@ timezone: "America/Vancouver"
 markdown: kramdown
 highlighter: rouge
 permalink: /:year-:month-:day-:title/
-paginate: 5
 
 kramdown:
   input: GFM
@@ -212,5 +213,3 @@ plugins:
 
 # Beautiful Jekyll / Dean Attali
 # 2fc73a3a967e97599c9763d05e564189
-
-theme: jekyll-theme-slate

@@ -1,7 +1,6 @@
 ---
-layout: page
-title: Teaching
-show-avatar: True
+layout: academic
+title: Teaching archive
 ---
 
 

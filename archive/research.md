@@ -1,11 +1,6 @@
 ---
-layout: page
-
-
-
-
-title: Research
-show-avatar: True
+layout: academic
+title: Research archive
 ---
 
 ## Publications
@@ -27,7 +22,7 @@ show-avatar: True
 {: style="text-align: justify"}
 <p>&nbsp;</p> 
 
-* P. Clavier , E. Le Pennec, M. Geist . "Towards Minimax Optimality of Model-based Robust Reinforcement Learning" **UAI 2024 (oral)**, 2023. ([PDF]([http://proceedings.mlr.press/v138/pierre20a.html](https://arxiv.org/abs/2302.05372)){:target="_blank"})
+* P. Clavier , E. Le Pennec, M. Geist . "Towards Minimax Optimality of Model-based Robust Reinforcement Learning" **UAI 2024 (oral)**, 2023. ([Paper](https://arxiv.org/abs/2302.05372))
 {: style="text-align: justify"}
 <p>&nbsp;</p>
 
@@ -103,5 +98,4 @@ risk-averse formulation.
 
 * P. Clavier. "Sum-Product Network in the context of missing data". **Master Thesis**, 2020 ([PDF](https://www.diva-portal.org/smash/record.jsf?pid=diva2%3A1414624&dswid=9379){:target="_blank"})
 {: style="text-align: justify"}
-
 

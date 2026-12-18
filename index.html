@@ -1,5 +1,24 @@
 ---
-layout: home
-title: Welcome !
-subtitle: You are currently on the webpage of Pierre Clavier !
+layout: academic
+title: Home
+home: true
 ---
+
+<h1 class="sr">{{ site.title }}</h1>
+<div class="hero">
+  <figure>
+    <img class="photo" src="{{ '/assets/img/pierre-ewrl.jpg' | relative_url }}" width="540" height="405" alt="Pierre Clavier speaking at EWRL in Tübingen">
+    <figcaption>EWRL · Tübingen, 2025</figcaption>
+  </figure>
+  <p class="kicker">Research scientist · Cohere</p>
+  <div class="intro-copy">
+    {% capture introduction %}{% include introduction.md %}{% endcapture %}
+    {{ introduction | markdownify }}
+  </div>
+  <div class="profiles" aria-label="Contact and profiles">
+    <a href="https://scholar.google.com/{{ site.social-network-links.google-scholar }}">Google Scholar</a>
+    <a href="https://github.com/{{ site.social-network-links.github }}">GitHub</a>
+    <a href="https://www.linkedin.com/in/{{ site.social-network-links.linkedin }}/">LinkedIn</a>
+    <a href="mailto:{{ site.social-network-links.email }}">Email</a>
+  </div>
+</div>
