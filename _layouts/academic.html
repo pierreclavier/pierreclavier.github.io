@@ -13,12 +13,7 @@
     <a class="skip" href="#content">Skip to content</a>
     <div class="wrap">
       <header class="mast">
-        <a class="brand" href="{{ '/' | relative_url }}">
-          <svg class="mark" viewBox="0 0 32 26" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
-            <path d="M2 21h6l6-15h4l5 15h7"/><path d="M7 14h17" stroke-dasharray="2 3"/>
-          </svg>
-          {{ site.title }}
-        </a>
+        <a class="brand" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
         <nav aria-label="Main navigation">
           {% for link in site.navbar-links %}
             <a href="{{ link[1] | relative_url }}"{% if page.title == link[0] %} aria-current="page"{% endif %}>{{ link[0] }}</a>

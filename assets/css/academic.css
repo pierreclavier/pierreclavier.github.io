@@ -22,8 +22,7 @@ a:hover { text-decoration-thickness: 2px; }
 .skip:focus { transform: none; }
 
 .mast { padding-top: 1.9rem; border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; align-items: baseline; gap: .9rem 2rem; flex-wrap: wrap; }
-.brand { display: inline-flex; align-items: center; gap: .6rem; font-weight: 650; font-size: 1.06rem; letter-spacing: -.025em; color: var(--ink); text-decoration: none; }
-.mark { color: var(--accent); width: 1.7rem; height: 1.5rem; flex: none; }
+.brand { font-weight: 650; font-size: 1.06rem; letter-spacing: -.025em; color: var(--ink); text-decoration: none; }
 nav { display: flex; flex-wrap: wrap; gap: clamp(.75rem, 2.4vw, 1.65rem); }
 nav a { display: inline-block; color: var(--muted); text-decoration: none; padding: .45rem 0 .85rem; border-bottom: 2px solid transparent; margin-bottom: -1px; font-weight: 550; font-size: .94rem; }
 nav a:hover, nav a[aria-current="page"] { color: var(--accent); border-color: currentColor; }
