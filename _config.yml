@@ -41,7 +41,7 @@ navbar-links:
 # Uncomment the links you want to show and add your information to each one.
 # If you don't want to show a link to an RSS feed, set rss to "false".
 social-network-links:
-  email: "pierre.clavier@polytechnique.edu"
+  email: "pierre.clavier@cohere.com"
   
   github: pierreclavier
   
