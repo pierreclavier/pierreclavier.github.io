@@ -6,9 +6,9 @@ I graduated from a Master in Mathematics and Machine Learning at [MVA](https://w
 
 As I love teaching, I also give Reinforcement Learning classes at [Ecole polytechnique](https://www.polytechnique.edu/) with a focus on applications of RL in LLMs. On the same topic, I will also give similar classes at [Ecole des Mines de Paris](https://www.minesparis.psl.eu/) in the Large-Scale Machine Learning course in 2026 as a Lecturer.
 
-My PhD thesis (available [here](https://theses.hal.science/tel-04956954/)) focused on trying to Robustify **Reinforcement Learning**. Moreover, I have a great interest currently in :
+My PhD thesis (available [here](https://theses.hal.science/tel-04956954/)) focused on trying to Robustify Reinforcement Learning. Moreover, I have a great interest currently in :
 
-- **Reinforcement Learning with Verifiable Reward**
-- **Online Distillation**
-- **Diffusion Modelling**
-- **New LLM architectures**
+- Reinforcement Learning with Verifiable Reward
+- Online Distillation
+- Diffusion Modelling
+- New LLM architectures
